@@ -2,7 +2,7 @@
 'use strict';
 // The published /app/ version must never share workout storage with the original page.
 const separateApp=true;
-const DB_NAME=separateApp?'GymLogAppDB':'GymTrackerIPhoneDB', STORE='workoutSessions', RECORD='current_workout_v2', LS_KEY=separateApp?'gym_log_app_current_v1':'gym_tracker_iphone_ls_v2', HISTORY='workout_history_v1', HISTORY_LS=separateApp?'gym_log_app_history_v1':'gym_tracker_history_v1', THEME_KEY=separateApp?'gym_log_app_theme':'gym_log_theme', RECOVERY_KEY=separateApp?'gym_log_app_recovery_v1':'gym_tracker_recovery_v1';
+const DB_NAME=separateApp?'GymLogFamilyDB':'GymTrackerIPhoneDB', STORE='workoutSessions', RECORD='current_workout_v2', LS_KEY=separateApp?'gym_log_family_current_v1':'gym_tracker_iphone_ls_v2', HISTORY='workout_history_v1', HISTORY_LS=separateApp?'gym_log_family_history_v1':'gym_tracker_history_v1', THEME_KEY=separateApp?'gym_log_family_theme':'gym_log_theme', RECOVERY_KEY=separateApp?'gym_log_family_recovery_v1':'gym_tracker_recovery_v1';
 const $=id=>document.getElementById(id);
 const uid=()=>globalThis.crypto?.randomUUID?.()||('id'+Date.now().toString(36)+Math.random().toString(36).slice(2));
 const today=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
